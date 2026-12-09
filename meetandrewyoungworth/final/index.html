@@ -55,74 +55,112 @@
       <!-- Below is code for headlines & text  -->
       <!-- *********************************** -->
 
-<div class="container mt-5 mb-5">
-  <div class="row justify-content-center text-center">
-    <div class="col-lg-10 text center">
-      <h1>Which Parts of New York Carry the Most Deer Ticks?</h1>
-      <h2>Since 2008, deer tick population around the state of New York has been tallied. Deer ticks carry diseases such as Lyme disease, anaplasmosis, babesiosis and more.</h2>
-      <h4>Andrew Youngworth</h4>
+<!-- ===== HERO ===== -->
+<header class="container text-center hero">
+  <h1>Which Parts of New York Carry the Most Deer Ticks?</h1>
+  <p class="lead-line">Deer ticks are now denser and more often infected with Lyme bacteria across much of upstate New York. Here is where, and how fast it changed.</p>
+  <p class="byline">By Andrew Youngworth &middot; December 2026</p>
+  <nav class="jump-nav">
+    <a href="#density">Where ticks are</a>
+    <a href="#lyme">How Lyme changed</a>
+    <a href="#story">The story</a>
+    <a href="#sources">Sources</a>
+  </nav>
+</header>
+
+<!-- ===== BY THE NUMBERS ===== -->
+<section class="container my-5">
+  <div class="row text-center g-4">
+    <div class="col-md-4">
+      <div class="stat">1.8% &rarr; 58.4%</div>
+      <p class="stat-label">Share of tested ticks carrying Lyme bacteria in Cattaraugus County, 2008 vs. 2025</p>
+    </div>
+    <div class="col-md-4">
+      <div class="stat">15 of 18</div>
+      <p class="stat-label">Counties with enough data to compare where the Lyme rate rose</p>
+    </div>
+    <div class="col-md-4">
+      <div class="stat">343.8</div>
+      <p class="stat-label">Highest 2025 tick density, in Livingston County (one sampling site)</p>
     </div>
   </div>
-</div>
+</section>
 
-      <div class="container">
-        <div class="row justify-content-center">
-        <div class="col-md-9">
-       </div>
-       </div>
-    </div>
-
-      <br>
-
-      <br>
-
- <div class="container">
-  <div class="row justify-content-center text center">
-    <div class="col-md-9 text center">
-        <p>I used data.ny.gov to get my data. This will be a paragraph where I give an introduction to my topic and explain how dangerous deer ticks, and explain what parts of New York carry the most deer ticks.</p>
-    </div>
-  </div>
-</div>
-
-<br/>
-
-    <div class="container my-5">
-     <div class="row justify-content-center align-items-center g-5">
-      <div class="col-lg-6">
-        <iframe title="Adult Deer Tick Density Chart: Beginning 2008" aria-label="Choropleth map" id="datawrapper-chart-1gPEa" src="https://datawrapper.dwcdn.net/1gPEa/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="566" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
-      </div>
-      <div class="col-lg-5 text center">
-        <p>This is my data. I will have a super long paragraph explaining this map. I will highlight the red counties, the blue counties, and notable patterns that can be seen on this map. You can see a lot of cities on this map to really get a feel for what area draw larger deer tick population. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-      </div>
-     </div>
-    </div>
-
-
-    <br/>
-
-<div class="container my-5">
+<!-- ===== VIZ 1: DENSITY ===== -->
+<section id="density" class="container my-5">
   <div class="row justify-content-center align-items-center g-5">
+    <div class="col-lg-7">
+      <iframe title="Deer tick density by county, 2025" aria-label="Choropleth map"
+              id="datawrapper-chart-1gPEa" src="https://datawrapper.dwcdn.net/1gPEa/"
+              scrolling="no" frameborder="0"
+              style="width:0; min-width:100% !important; border:none;"
+              height="650" data-external="1"></iframe>
+    </div>
     <div class="col-lg-5">
-      <img src="Photo here.jpg" alt="Photo of my source" class="img-fluid source-photo">
-      </div>
-    <div class="col-lg-5 text center">
-        <p>This will be a paragraph where I introduce my source. I will describe his background, and I will include a few quotes about the data. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-       </div>
-      </div>
-     </div>
-
-    <br/>
-
- <div class="container my-5">
-  <div class="row justify-content-center">
-    <div class="col-md-9 text-center">
-        <p>This will be the conclusion paragraph. I am going to wrap up this story with potentially one more quote from my source. I will also do more research into this topic and I can explain why ticks appear in specific areas around the state and note any important or big trends over the last 18 years. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      <h3>Where the ticks are</h3>
+      <p>Write 2-3 sentences: which counties were densest in 2025, and the single-site caveat for Livingston and Ontario.</p>
     </div>
   </div>
-</div>
+</section>
 
-    <br/>
+<!-- ===== VIZ 2: LYME RATE ===== -->
+<section id="lyme" class="container my-5">
+  <div class="row justify-content-center align-items-center g-5">
+    <div class="col-lg-5 order-lg-1 order-2">
+      <h3>How Lyme changed</h3>
+      <p>Write 2-3 sentences: the biggest jumps (Cattaraugus, Washington, Sullivan, Chemung) and the three counties that stayed about the same.</p>
+    </div>
+    <div class="col-lg-7 order-lg-2 order-1">
+      <iframe title="Lyme infection rate in tested ticks, 2008 vs. 2025" aria-label="Arrow plot"
+              id="datawrapper-chart-fsEq8" src="https://datawrapper.dwcdn.net/fsEq8/"
+              scrolling="no" frameborder="0"
+              style="width:0; min-width:100% !important; border:none;"
+              height="650" data-external="1"></iframe>
+    </div>
+  </div>
+</section>
 
+<!-- ===== SOURCE ===== -->
+<section class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-9">
+      <div class="source-box">
+        <h3>From the field</h3>
+        <p class="pull-quote">[Paste one short, accurate quote from your interview here.]</p>
+        <p class="source-credit">Glenn Reisweber, former director of Lime Hollow, a nature center in Cortland</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ESSAY SNIPPET ===== -->
+<section id="story" class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-9">
+      <div class="story-card">
+        <p class="kicker">The story</p>
+        <h2>Your Story Headline Goes Here</h2>
+        <p>[Paste the first 2-3 sentences of your story here.]</p>
+        <a class="btn-read" href="essay/index.html">Read the full story &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOURCES & METHODOLOGY ===== -->
+<section id="sources" class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-9">
+      <h3>Sources and methodology</h3>
+      <p>Data: New York State Department of Health, <a href="https://health.data.ny.gov/stories/s/fkdr-6a5t" target="_blank">Adult Deer Tick Collection Data by County</a>. Density is adult deer ticks collected per 1,000 meters sampled. Lyme rate is the percentage of tested adult ticks positive for <em>Borrelia burgdorferi</em>.</p>
+      <p>The Lyme chart includes counties that tested at least 50 ticks in both years. Counties without 2025 data are gray on the map, which does not mean no ticks. New York City is not included in the state data.</p>
+      <p><a href="YOUR-DATA-DIARY-LINK" target="_blank">Read the data diary</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- Datawrapper auto-resize (one copy for the whole page) -->
+<script>!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){r.style.height=a.data["datawrapper-height"][t]+"px"}}}))}();</script>
       <!-- *********************************** -->
       <!-- Below is how you create layout      -->
       <!-- *********************************** -->
